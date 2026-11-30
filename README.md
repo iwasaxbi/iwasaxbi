@@ -3,7 +3,7 @@
      THEME: INK BLACK x WARM CREAM (+ one rose accent)
      Canvas #0d0e11 | Cream #efe9d8 | Accent #d9788d
 
-     IMAGE SLOTS (put your files inside /images):
+     IMAGE SLOTS (put your files inside /IMAGES):
        hero.jpg      -> Pinterest edit, top banner (wide, ~3:1)
        about.png     -> about section, right side
        stack.jpg     -> strip under Arsenal header (wide)
@@ -17,7 +17,7 @@
 
 <div align="center">
 
-<img src="./images/hero.jpg" width="100%" alt="Hero"/>
+<img src="./IMAGES/hero.jpg" width="100%" alt="Hero"/>
 
 <br/>
 
@@ -57,7 +57,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d0e11,50:1c1c20,100:0d0e11&height=70&section=header&text=A%20B%20O%20U%20T&fontSize=24&fontColor=efe9d8&fontAlignY=50&animation=fadeIn" width="100%" alt="About"/>
 
-<img align="right" width="200" src="./images/about.png" alt="About art"/>
+<img align="right" width="200" src="./IMAGES/about.png" alt="About art"/>
 
 Hey, I'm **Abhishek**.
 
@@ -91,7 +91,7 @@ I build websites, experiment with automation, explore systems and occasionally s
 
 <div align="center">
 
-<img src="./images/stack.jpg" width="100%" alt="Stack art"/>
+<img src="./IMAGES/stack.jpg" width="100%" alt="Stack art"/>
 
 <br/><br/>
 
@@ -123,7 +123,7 @@ I build websites, experiment with automation, explore systems and occasionally s
 
 <div align="center">
 
-<img src="./images/projects.jpg" width="100%" alt="Projects art"/>
+<img src="./IMAGES/projects.jpg" width="100%" alt="Projects art"/>
 
 <br/><br/>
 
@@ -162,7 +162,7 @@ I build websites, experiment with automation, explore systems and occasionally s
 
 <div align="center">
 
-<img src="./images/anime-loop.gif" width="350" alt="Anime loop"/>
+<img src="./IMAGES/anime-loop.gif" width="350" alt="Anime loop"/>
 
 <br/><br/>
 
@@ -176,7 +176,7 @@ I build websites, experiment with automation, explore systems and occasionally s
 
 <div align="center">
 
-<img src="./images/contact.png" width="260" alt="Contact art"/>
+<img src="./IMAGES/contact.png" width="260" alt="Contact art"/>
 
 <br/><br/>
 
@@ -210,7 +210,7 @@ I build websites, experiment with automation, explore systems and occasionally s
 
 <br/><br/>
 
-<img src="./images/footer.jpg" width="100%" alt="Footer art"/>
+<img src="./IMAGES/footer.jpg" width="100%" alt="Footer art"/>
 
 </div>
 
