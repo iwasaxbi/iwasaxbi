@@ -150,10 +150,6 @@ I build websites, experiment with automation, explore systems and occasionally s
 
 <img width="80%" src="https://streak-stats.demolab.com?user=iwasaxbi&hide_border=true&background=0d0e11&ring=efe9d8&fire=d9788d&currStreakLabel=efe9d8&sideLabels=b9b4a5&currStreakNum=efe9d8&sideNums=efe9d8&dates=777777" alt="Streak"/>
 
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=iwasaxbi&bg_color=0d0e11&color=b9b4a5&line=efe9d8&point=d9788d&area=true&area_color=efe9d8&hide_border=true" width="100%" alt="Contribution graph"/>
-
 </div>
 
 <!-- =============== OUTSIDE THE SIMULATION =============== -->
